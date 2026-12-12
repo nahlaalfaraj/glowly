@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GLOWLY – Your Beauty, Your Way</title>
+  <meta name="description" content="GLOWLY interactive prototype – beauty discovery, salon reels, Smart Beauty Finder and AI Skin Analysis demo. University of Hail student project.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- gradient used by active nav icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <linearGradient id="gradStroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9799F"/><stop offset="1" stop-color="#9F86D9"/></linearGradient>
+  </defs></svg>
+
+  <div class="app">
+    <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+    <main class="main" id="main" tabindex="-1"></main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Sample data is kept separate from the interface code -->
+  <script src="data.js"></script>
+  <script src="art.js"></script>
+  <script src="store.js"></script>
+  <script src="ui.js"></script>
+  <script src="views-customer.js"></script>
+  <script src="views-ai.js"></script>
+  <script src="views-reels.js"></script>
+  <script src="views-profile.js"></script>
+  <script src="views-owner.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
